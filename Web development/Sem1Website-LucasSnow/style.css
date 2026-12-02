@@ -112,6 +112,14 @@ button {
 	color: #fff;
 }
 
+#form-status {
+	margin: 12px 0 0;
+	padding: 0;
+	border: 0;
+	background: transparent;
+	font-weight: bold;
+}
+
 @media (max-width: 600px) {
 	body {
 		padding: 28px 16px;
